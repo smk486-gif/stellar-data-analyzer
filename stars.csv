@@ -1,1 +1,20 @@
-
+star name,  distance (ly),  luminostiy (3.828*10^26 w),  temperature (K)
+Sun,  0.0000158,  1,  5772
+Sirius,  8.6,  25.4,  9940
+Polaris,  447,  1880,  6600
+Betelgeuse,  478,  76050,  3379
+Vega,  25,  47.2,  9600
+Alpha Centauri A,  4.37,  1.51,  5804
+Barnard's Star,  5.96,  0.0034,  3195
+Proxima Centauri,  4.24,  0.00156,  3000
+Procyon,  11.46,  7.2,  6582
+Canopus,  310,  10700,  7400
+Arcturus,  36.7,  170,  4200
+Rigel,  855,  120000,  11300
+Antares,  550,  10000,  3660
+Bellatrix,  247.5,  5200,  22000
+Thuban,  303,  294,  9800
+Alkaid,  104,  1350,  16820
+Zubenelgenubi,  75,  3.83,  8350
+Stephenson 2-18,  19500,  437000,  3200
+R136a1,  163000,  6750000,  49500
