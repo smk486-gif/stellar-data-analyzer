@@ -1,4 +1,4 @@
-star name,  distance (ly),  luminostiy (3.828*10^26 w),  temperature (K)
+star_name,distance_ly,solar_luminostiy,temperature_K
 Sun,  0.0000158,  1,  5772
 Sirius,  8.6,  25.4,  9940
 Polaris,  447,  1880,  6600
